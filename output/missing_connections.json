@@ -1,0 +1,11 @@
+{
+  "isolated_clusters": [],
+  "bridge_opportunities": [],
+  "knowledge_gaps": [
+    {
+      "type": "tag_diversity",
+      "description": "High tag diversity (20 unique tags) suggests potential for more specific clustering"
+    }
+  ],
+  "recommended_connections": []
+}
